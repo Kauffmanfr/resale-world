@@ -1,12 +1,19 @@
 {
+  "id": "resale-world",
   "name": "Resale World",
   "short_name": "Resale World",
+  "description": "Мобильный симулятор ресейла одежды и кроссовок",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#12151e",
   "theme_color": "#12151e",
   "icons": [
-    { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
